@@ -26,3 +26,4 @@ An integrated project using Python, SQL, Excel, JSON, and Rule-Based AI.
 - Closed Tickets: 12
 - SLA Breaches: 4
 - Average Resolution Time: 13.5
+Project completed as part of the Smart IT Helpdesk Capstone.
